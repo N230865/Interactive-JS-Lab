@@ -111,7 +111,90 @@ console.log(collegeName);
     <p id="const-output"></p>
 </div>
 
+<!-- JavaScript Scope -->
+<h2>JavaScript Scope</h2>
 
+<p>
+    Scope determines where variables can be accessed
+    in a JavaScript program. JavaScript has different
+    types of scope that control variable accessibility.
+</p>
+<h3>1. Global Scope</h3>
+
+<p>
+    A variable declared outside all functions and blocks
+    has global scope. It can be accessed from anywhere
+    in the JavaScript program.
+</p>
+
+<pre><code>let college = "ABC Engineering College";
+
+function displayCollege() {
+    console.log(college);
+}
+
+displayCollege();
+console.log(college);</code></pre>
+<button onclick="runGlobalScope()">Run Example</button>
+<p id="global-output"></p>
+<h3>2. Function Scope</h3>
+
+<p>
+    A variable declared inside a function can be accessed
+    only within that function. It cannot be accessed
+    from outside the function.
+</p>
+
+<pre><code>function displayMessage() {
+    let message = "Welcome to JavaScript!";
+    console.log(message);
+}
+
+displayMessage();
+
+// console.log(message);
+// This will cause an error!</code></pre>
+
+<button onclick="runFunctionScope()">Run Example</button>
+<p id="function-scope-output"></p>
+<h3>3. Block Scope</h3>
+
+<p>
+    A variable declared with let or const inside a block
+    (within curly braces) can be accessed only inside that block.
+</p>
+
+<pre><code>{
+    let city = "Hyderabad";
+    console.log(city);
+}
+
+// console.log(city);
+// This will cause an error!</code></pre>
+
+<button onclick="runBlockScope()">Run Example</button>
+<p id="block-scope-output"></p>
+<h3>4. Lexical Scope</h3>
+
+<p>
+    Lexical scope means an inner function can access
+    variables declared in its outer function.
+</p>
+
+<pre><code>function outerFunction() {
+    let message = "Hello JavaScript!";
+
+    function innerFunction() {
+        console.log(message);
+    }
+
+    innerFunction();
+}
+
+outerFunction();</code></pre>
+
+<button onclick="runLexicalScope()">Run Example</button>
+<p id="lexical-output"></p>
 
 </section>
 
