@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Js</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav>
+            <h2>Interactive Js</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#variables">Variables & Scope</a></li>
+                <li><a href="#functions">Functions</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#triggers">Event Triggers</a></li>
+                <li><a href="#popups">Popup Boxes</a></li>
+                <li><a href="#menu">Food Menu</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+
+
+    <!-- Home Section -->
+    <section id="home">
+        <h1>Welcome to Interactive Js</h1>
+    </section>
+
+    <!-- Variables and Scope -->
+    
+<section id="variables">
+
+    <h2>JavaScript Variables</h2>
+
+    <p>
+        Variables are containers used to store data in JavaScript.
+        They allow us to store and manage information such as
+        names, numbers, and other values.
+    </p>
+
+    <h3>Types of Variables</h3>
+
+    <h4>1. var</h4>
+    <p>
+        The var keyword is used to declare variables.
+        It can be updated and redeclared within the same scope.
+    </p>
+
+    <h4>2. let</h4>
+    <p>
+        The let keyword is used to declare variables.
+        It can be updated but cannot be redeclared
+        in the same scope.
+    </p>
+
+    <h4>3. const</h4>
+    <p>
+        The const keyword is used to declare variables
+        that cannot be reassigned after initialization.
+    </p>
+
+    <h3>Try It Yourself – Variables</h3>
+
+    <p>Click the buttons to see how var, let and const work.</p>
+
+   
+<!-- Example 1: var -->
+<div>
+    <h4>Example 1: var</h4>
+
+    <pre><code>var studentName = "Bhargavi";
+studentName = "JavaScript Student";
+console.log(studentName);</code></pre>
+
+    <button onclick="runVarExample()">Run Example</button>
+    <p id="var-output"></p>
+</div>
+
+
+<!-- Example 2: let -->
+<div>
+    <h4>Example 2: let</h4>
+
+    <pre><code>let marks = 80;
+marks = 95;
+console.log(marks);</code></pre>
+
+    <button onclick="runLetExample()">Run Example</button>
+    <p id="let-output"></p>
+</div>
+
+
+<!-- Example 3: const -->
+<div>
+    <h4>Example 3: const</h4>
+
+    <pre><code>const collegeName = "ABC Engineering College";
+console.log(collegeName);
+
+// collegeName = "XYZ Engineering College";
+// This will cause an error!</code></pre>
+
+    <button onclick="runConstExample()">Run Example</button>
+    <p id="const-output"></p>
+</div>
+
+
+
+</section>
+
+
+    <!-- Functions -->
+    <section id="functions">
+        <h2>JavaScript Functions</h2>
+    </section>
+
+    <!-- Events -->
+    <section id="events">
+        <h2>JavaScript Events</h2>
+    </section>
+
+    <!-- Event Triggers -->
+    <section id="triggers">
+        <h2>JavaScript Event Triggers</h2>
+    </section>
+
+    <!-- Popup Boxes -->
+    <section id="popups">
+        <h2>JavaScript Popup Boxes</h2>
+    </section>
+
+    <!-- Food Menu -->
+    <section id="menu">
+        <h2>Our Food Menu</h2>
+    </section>
+
+</main>
+
+</body>
+<script src="script.js" defer></script>
+</html>

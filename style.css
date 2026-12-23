@@ -1,0 +1,182 @@
+
+/* =====================================
+   INTERACTIVE JS LAB
+   TEAL & SAND - LIGHT THEME
+===================================== */
+
+/* Basic Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #F1F7F5;
+    color: #183F46;
+    line-height: 1.6;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #FFFFFF;
+    padding: 18px 35px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(24, 63, 70, 0.08);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav h2 {
+    color: #287C75;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #183F46;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #73B7A8;
+}
+
+/* Main Sections */
+section {
+    padding: 60px 35px;
+    min-height: 180px;
+    scroll-margin-top: 100px;
+}
+
+/* Home Section */
+#home {
+    background: linear-gradient(135deg, #F1F7F5, #CDE5DF);
+    text-align: center;
+    min-height: 320px;
+    padding: 100px 30px;
+    border-radius: 0 0 25px 25px;
+}
+
+#home h1 {
+    color: #287C75;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+#home p {
+    color: #42666A;
+    font-size: 17px;
+}
+
+/* Learning Sections */
+#variables,
+#functions,
+#events,
+#triggers,
+#popups,
+#menu {
+    background-color: #FFFFFF;
+    margin: 25px auto;
+    width: 90%;
+    border-radius: 18px;
+    padding: 35px;
+    box-shadow: 0 5px 20px rgba(24, 63, 70, 0.07);
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+#variables:hover,
+#functions:hover,
+#events:hover,
+#triggers:hover,
+#popups:hover,
+#menu:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 25px rgba(40, 124, 117, 0.12);
+}
+
+/* Section Headings */
+section h2 {
+    color: #287C75;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    section {
+        padding: 35px 20px;
+    }
+
+    #home h1 {
+        font-size: 28px;
+    }
+
+    #variables,
+    #functions,
+    #events,
+    #triggers,
+    #popups,
+    #menu {
+        width: 95%;
+        padding: 25px;
+    }
+}
+
+/* Code Example Boxes */
+pre {
+    background-color: #F0F2F2;
+    padding: 22px;
+    border-radius: 12px;
+    margin: 15px 0 20px;
+    overflow-x: auto;
+    border: 1px solid #DCE5E3;
+}
+
+pre code {
+    font-family: 'Consolas', 'Courier New', monospace;
+    font-size: 15px;
+    color: #287C45;
+    line-height: 1.8;
+    white-space: pre;
+    display: block;
+}
