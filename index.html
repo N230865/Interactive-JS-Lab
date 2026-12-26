@@ -480,14 +480,197 @@ showMessage();</code></pre>
 </section>
 
     <!-- Event Triggers -->
-    <section id="triggers">
-        <h2>JavaScript Event Triggers</h2>
-    </section>
+   
+<section id="triggers">
+
+    <h2>JavaScript Event Triggers</h2>
+
+    <p>
+        Event handling in JavaScript allows us to execute
+        code when a specific event occurs. Events can be
+        handled using different methods such as inline
+        HTML attributes, DOM event properties and
+        addEventListener().
+    </p>
+
+<!-- 1. Inline Event Handling -->
+<h3>1. Inline Event Handling</h3>
+
+<p>
+    Inline event handling uses event attributes directly
+    inside HTML elements to execute JavaScript code.
+</p>
+
+<pre><code>&lt;button onclick="alert('Hello!')"&gt;
+    Click Me
+&lt;/button&gt;</code></pre>
+
+<button onclick="runInlineEvent()">Test Inline Event</button>
+<p id="inline-output"></p>
+
+
+<!-- 2. DOM Event Property -->
+<h3>2. DOM Event Property</h3>
+
+<p>
+    DOM event properties allow us to assign a JavaScript
+    function directly to an element's event property.
+</p>
+
+<pre><code>button.onclick = function() {
+    console.log("DOM event property triggered!");
+};</code></pre>
+
+<button id="dom-event-button">Test DOM Event Property</button>
+<p id="dom-output"></p>
+
+
+<!-- 3. addEventListener() -->
+<h3>3. addEventListener()</h3>
+
+<p>
+    The addEventListener() method attaches an event handler
+    to an element without overwriting existing handlers.
+</p>
+
+<pre><code>button.addEventListener("click", function() {
+    console.log("Event listener triggered!");
+});</code></pre>
+
+<button id="listener-button">Test addEventListener</button>
+<p id="listener-output"></p>
+
+
+<!-- 4. removeEventListener() -->
+<h3>4. removeEventListener()</h3>
+
+<p>
+    The removeEventListener() method removes an event
+    handler that was previously attached using
+    addEventListener().
+</p>
+
+<pre><code>function showMessage() {
+    console.log("Button clicked!");
+}
+
+button.addEventListener("click", showMessage);
+button.removeEventListener("click", showMessage);</code></pre>
+
+<button id="remove-button">Test removeEventListener</button>
+<p id="remove-output"></p>
+
+<!-- 5. Click Event -->
+<h3>A. Click Event</h3>
+
+<p>
+    The click event occurs when a user clicks on an
+    HTML element, such as a button or link.
+</p>
+
+<pre><code>button.addEventListener("click", function() {
+    console.log("Button clicked!");
+});</code></pre>
+
+<button id="click-event-button">Test Click Event</button>
+<p id="click-output"></p>
+
+
+<!-- 6. dispatchEvent() -->
+<h3>B. dispatchEvent()</h3>
+
+<p>
+    The dispatchEvent() method is used to manually
+    trigger an event on an HTML element.
+</p>
+
+<pre><code>let event = new Event("click");
+button.dispatchEvent(event);</code></pre>
+
+<button id="dispatch-button">Trigger Click Event</button>
+<p id="dispatch-output"></p>
+
+
+<!-- 7. CustomEvent -->
+<h3>C. CustomEvent</h3>
+
+<p>
+    CustomEvent allows developers to create and trigger
+    their own events with additional information.
+</p>
+
+<pre><code>let customEvent = new CustomEvent("greet", {
+    detail: { message: "Hello from Custom Event!" }
+});
+
+document.dispatchEvent(customEvent);</code></pre>
+
+<button id="custom-event-button">Test Custom Event</button>
+<p id="custom-output"></p>
+
+
+</section>
 
     <!-- Popup Boxes -->
-    <section id="popups">
-        <h2>JavaScript Popup Boxes</h2>
-    </section>
+    
+<section id="popups">
+
+    <h2>JavaScript Popup Boxes</h2>
+
+    <p>
+        JavaScript provides popup boxes to display messages,
+        receive confirmation from users and collect input.
+        These popup boxes help websites interact with users.
+    </p>
+
+<!-- A. Alert Box -->
+<h3>A. Alert Box</h3>
+
+<p>
+    The alert() method displays a message to the user
+    with an OK button. It is commonly used to show
+    notifications or important information.
+</p>
+
+<pre><code>alert("Welcome to Interactive JS Lab!");</code></pre>
+
+<button onclick="showAlert()">Test Alert</button>
+
+
+<!-- B. Confirm Box -->
+<h3>B. Confirm Box</h3>
+
+<p>
+    The confirm() method displays a popup with OK and
+    Cancel buttons. It returns true if the user clicks
+    OK and false if the user clicks Cancel.
+</p>
+
+<pre><code>let result = confirm("Do you want to continue?");
+console.log(result);</code></pre>
+
+<button onclick="showConfirm()">Test Confirm</button>
+<p id="confirm-output"></p>
+
+
+<!-- C. Prompt Box -->
+<h3>C. Prompt Box</h3>
+
+<p>
+    The prompt() method displays a popup that allows
+    the user to enter information. It returns the
+    entered value or null if Cancel is clicked.
+</p>
+
+<pre><code>let name = prompt("Enter your name:");
+console.log(name);</code></pre>
+
+<button onclick="showPrompt()">Test Prompt</button>
+<p id="prompt-output"></p>
+
+
+</section>
+
 
     <!-- Food Menu -->
     <section id="menu">

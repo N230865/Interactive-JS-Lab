@@ -221,3 +221,122 @@ function runWindowEvent() {
     document.getElementById("window-output").textContent =
         "Window event example executed successfully!";
 }
+
+// 1. Inline Event Handling
+function runInlineEvent() {
+    console.log("Inline event triggered!");
+
+    document.getElementById("inline-output").textContent =
+        "Inline event executed successfully!";
+}
+
+
+// 2. DOM Event Property
+document.getElementById("dom-event-button").onclick = function() {
+    console.log("DOM event property triggered!");
+
+    document.getElementById("dom-output").textContent =
+        "DOM event property executed successfully!";
+};
+
+
+// 3. addEventListener()
+document.getElementById("listener-button")
+    .addEventListener("click", function() {
+        console.log("Event listener triggered!");
+
+        document.getElementById("listener-output").textContent =
+            "addEventListener() executed successfully!";
+    });
+
+
+// 4. removeEventListener()
+function showRemoveMessage() {
+    document.getElementById("remove-output").textContent =
+        "Event listener is still active!";
+}
+
+const removeButton = document.getElementById("remove-button");
+
+removeButton.addEventListener("click", showRemoveMessage);
+
+// Remove the event listener after 5 seconds
+setTimeout(function() {
+    removeButton.removeEventListener("click", showRemoveMessage);
+
+    document.getElementById("remove-output").textContent =
+        "Event listener removed successfully!";
+}, 5000);
+
+// 5. Click Event
+document.getElementById("click-event-button")
+    .addEventListener("click", function() {
+        console.log("Button clicked!");
+
+        document.getElementById("click-output").textContent =
+            "Click event triggered successfully!";
+    });
+
+
+// 6. dispatchEvent()
+const dispatchButton = document.getElementById("dispatch-button");
+
+dispatchButton.addEventListener("click", function() {
+    console.log("Click event triggered using dispatchEvent!");
+
+    document.getElementById("dispatch-output").textContent =
+        "Event triggered manually using dispatchEvent()!";
+});
+
+
+// 7. CustomEvent
+document.getElementById("custom-event-button")
+    .addEventListener("click", function() {
+        const customEvent = new CustomEvent("greet", {
+            detail: {
+                message: "Hello from Custom Event!"
+            }
+        });
+
+        document.dispatchEvent(customEvent);
+    });
+
+document.addEventListener("greet", function(event) {
+    console.log(event.detail.message);
+
+    document.getElementById("custom-output").textContent =
+        event.detail.message;
+});
+
+// A. Alert Box
+function showAlert() {
+    alert("Welcome to Interactive JS Lab!");
+}
+
+
+// B. Confirm Box
+function showConfirm() {
+    let result = confirm("Do you want to continue?");
+
+    if (result) {
+        document.getElementById("confirm-output").textContent =
+            "You clicked OK!";
+    } else {
+        document.getElementById("confirm-output").textContent =
+            "You clicked Cancel!";
+    }
+}
+
+
+// C. Prompt Box
+function showPrompt() {
+    let name = prompt("Enter your name:");
+
+    if (name !== null && name.trim() !== "") {
+        document.getElementById("prompt-output").textContent =
+            "Welcome, " + name + "!";
+    } else {
+        document.getElementById("prompt-output").textContent =
+            "No name entered.";
+    }
+}
