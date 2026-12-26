@@ -40,6 +40,7 @@ nav {
     gap: 15px;
 }
 
+
 nav h2 {
     color: #287C75;
     font-size: 24px;
@@ -78,8 +79,8 @@ section {
     text-align: center;
     padding: 40px 20px;
     border-radius: 0 0 25px 25px;
-    height:220px;
-    min-height:220px;
+    height:200px;
+    min-height:200px;
     box-sizing:border-box;
 
 }
@@ -210,4 +211,236 @@ pre code {
     margin-top: 12px;
     margin-bottom: 22px;
     padding: 24px;
+}
+
+/* Food Menu Image Cards */
+
+.food-menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.food-item {
+    background: #FFFFFF;
+    border: 1px solid #DCE5E3;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(24, 63, 70, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(24, 63, 70, 0.15);
+}
+
+.food-item img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    display: block;
+}
+
+.food-item h4 {
+    color: #183F46;
+    font-size: 18px;
+    margin: 15px 8px 8px;
+}
+
+.food-item p {
+    color: #287C75;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.food-item button {
+    background: #287C75;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.food-item button:hover {
+    background: #183F46;
+}
+
+/* Responsive Food Menu */
+
+@media (max-width: 768px) {
+    .food-menu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .food-menu {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Increase Fresh Juice image height */
+.food-item:nth-child(5) img {
+    height: 260px;
+    object-position: top;
+}
+
+/* Shopping Cart Layout */
+
+.cart-container {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 25px;
+    margin-top: 20px;
+    align-items: start;
+}
+
+/* Cart Items Section */
+
+#cart-items {
+    background: #FFFFFF;
+    border: 1px solid #DCE5E3;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(24, 63, 70, 0.06);
+}
+
+#cart-items > div {
+    padding: 15px;
+    margin-bottom: 12px;
+    background: #F1F7F5;
+    border-radius: 10px;
+}
+
+#cart-items h4 {
+    color: #183F46;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+#cart-items p {
+    margin: 6px 0;
+    color: #45636A;
+}
+
+/* Cart Action Buttons */
+
+#cart-items button {
+    background: #287C75;
+    color: white;
+    border: none;
+    padding: 7px 13px;
+    margin: 8px 5px 0 0;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#cart-items button:hover {
+    background: #183F46;
+}
+
+/* Bill Summary */
+
+.cart-summary {
+    background: #CDE5DF;
+    border: 1px solid #B5D8D0;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 12px rgba(24, 63, 70, 0.08);
+}
+
+.cart-summary h4 {
+    color: #183F46;
+    font-size: 19px;
+    margin-bottom: 18px;
+}
+
+.cart-summary p {
+    display: flex;
+    justify-content: flex-start;
+    gap: 5px;
+    color: #365D5D;
+    padding: 10px 0;
+    border-bottom: 1px solid #B5D8D0;
+}
+
+.cart-summary h4:last-child {
+    background: #287C75;
+    color: white;
+    padding: 15px;
+    border-radius: 9px;
+    margin-top: 18px;
+    text-align: center;
+}
+
+/* Place Order Button */
+
+#place-order-button {
+    grid-column: 1 / -1;
+    background: #287C75;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#place-order-button:hover {
+    background: #183F46;
+    transform: translateY(-2px);
+}
+
+/* Responsive Cart */
+
+@media (max-width: 768px) {
+    .cart-container {
+        grid-template-columns: 1fr;
+    }
+
+    #place-order-button {
+        grid-column: auto;
+    }
+}
+/* Food Search Bar */
+.search-container {
+    margin: 20px 0 25px;
+    max-width: 450px;
+}
+
+#food-search {
+    width: 100%;
+    padding: 14px 18px;
+    border: 1.5px solid #CDE5DF;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    color: #183F46;
+    font-size: 15px;
+    outline: none;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+#food-search::placeholder {
+    color: #8A9D99;
+}
+
+#food-search:focus {
+    border-color: #287C75;
+    box-shadow: 0 0 8px rgba(40, 124, 117, 0.2);
+}
+#customer-name-output {
+    color: #287C75;
+    font-weight: 600;
+    font-size: 16px;
+    margin: 15px 0;
 }
