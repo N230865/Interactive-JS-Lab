@@ -201,13 +201,283 @@ outerFunction();</code></pre>
 
     <!-- Functions -->
     <section id="functions">
-        <h2>JavaScript Functions</h2>
-    </section>
+
+    <h2>JavaScript Functions</h2>
+
+    <p>
+        A function is a block of reusable code designed
+        to perform a particular task. Functions help
+        organize code and avoid repetition.
+    </p>
+
+    <h3>1. Function Declaration</h3>
+
+    <p>
+        A function declaration defines a function using
+        the function keyword, followed by its name and
+        a block of code. It can be called before or after
+        its declaration.
+    </p>
+
+    <pre><code>function greet() {
+    console.log("Hello, JavaScript!");
+}
+
+greet();</code></pre>
+
+    <button onclick="runFunctionDeclaration()">Run Example</button>
+    <p id="declaration-output"></p>
+    <h3>2. Function Expression</h3>
+
+<p>
+    A function expression stores a function inside a variable.
+    The function can be called using that variable.
+</p>
+
+<pre><code>const add = function(a, b) {
+    return a + b;
+};
+
+console.log(add(10, 20));</code></pre>
+
+<button onclick="runFunctionExpression()">Run Example</button>
+<p id="expression-output"></p>
+<h3>3. Arrow Function</h3>
+
+<p>
+    An arrow function is a shorter way of writing a function
+    using the arrow (=&gt;) syntax.
+</p>
+
+<pre><code>const multiply = (a, b) =&gt; {
+    return a * b;
+};
+
+console.log(multiply(5, 4));</code></pre>
+
+<button onclick="runArrowFunction()">Run Example</button>
+<p id="arrow-output"></p>
+
+<h3>4. Anonymous Function</h3>
+
+<p>
+    An anonymous function is a function without a name.
+    It is commonly assigned to a variable or passed as an argument.
+</p>
+
+<pre><code>const showMessage = function() {
+    return "This is an anonymous function!";
+};
+
+console.log(showMessage());</code></pre>
+
+<button onclick="runAnonymousFunction()">Run Example</button>
+<p id="anonymous-output"></p>
+<h3>5. IIFE (Immediately Invoked Function Expression)</h3>
+
+<p>
+    An IIFE is a function that runs immediately after it is defined.
+    It does not need to be called separately.
+</p>
+
+<pre><code>(function() {
+    console.log("IIFE executed immediately!");
+})();</code></pre>
+
+<button onclick="runIIFE()">Run Example</button>
+<p id="iife-output"></p>
+<h2>Functions Based on Parameters and Return Values</h2>
+
+<p>
+    Functions can be classified based on whether they
+    accept parameters and whether they return values.
+    These features help perform calculations and
+    process data efficiently.
+</p>
+<h3>A. Function with Parameters</h3>
+
+<p>
+    A function with parameters accepts input values
+    when it is called. These values are used to
+    perform a specific operation.
+</p>
+
+<pre><code>function addToCart(item, quantity) {
+    console.log(item, quantity);
+}
+
+addToCart("Biryani", 2);</code></pre>
+
+<button onclick="runParameters()">Run Example</button>
+<p id="parameters-output"></p>
+
+<!-- B. Function without Parameters -->
+<h3>B. Function without Parameters</h3>
+
+<p>
+    A function without parameters does not accept any
+    input values. It performs a task using predefined
+    instructions.
+</p>
+
+<pre><code>function welcome() {
+    console.log("Welcome to Interactive JS Lab!");
+}
+
+welcome();</code></pre>
+
+<button onclick="runWithoutParameters()">Run Example</button>
+<p id="without-parameters-output"></p>
+
+
+<!-- C. Function with Return Value -->
+<h3>C. Function with Return Value</h3>
+
+<p>
+    A function with a return value sends a result back
+    to the statement that called it using the return keyword.
+</p>
+
+<pre><code>function calculateBill(price, quantity) {
+    return price * quantity;
+}
+
+let bill = calculateBill(100, 3);
+console.log(bill);</code></pre>
+
+<button onclick="runReturnValue()">Run Example</button>
+<p id="return-output"></p>
+
+
+<!-- D. Function without Return Value -->
+<h3>D. Function without Return Value</h3>
+
+<p>
+    A function without a return value performs an
+    operation but does not explicitly return any result.
+</p>
+
+<pre><code>function showMessage() {
+    console.log("Order placed successfully!");
+}
+
+showMessage();</code></pre>
+
+<button onclick="runNoReturn()">Run Example</button>
+<p id="no-return-output"></p>
+
+   
+
+</section>
 
     <!-- Events -->
-    <section id="events">
-        <h2>JavaScript Events</h2>
-    </section>
+   <section id="events">
+
+    <h2>JavaScript Events</h2>
+
+    <p>
+        JavaScript events are actions or occurrences
+        that happen in the browser. They can be triggered
+        by users or by the browser itself.
+    </p>
+
+    <p>
+        Examples include clicking a button, moving the
+        mouse, pressing a keyboard key, submitting a form
+        and loading a webpage.
+    </p>
+
+<h3>1. Mouse Events</h3>
+
+<p>
+    Mouse events occur when a user performs actions
+    using the mouse, such as clicking, double-clicking,
+    moving the mouse or hovering over an element.
+</p>
+
+<p><strong>Common Mouse Events:</strong></p>
+
+<ul>
+    <li>click – Occurs when an element is clicked.</li>
+    <li>dblclick – Occurs when an element is double-clicked.</li>
+    <li>mouseover – Occurs when the mouse moves over an element.</li>
+    <li>mouseout – Occurs when the mouse leaves an element.</li>
+</ul>
+
+<pre><code>button.addEventListener("click", function() {
+    console.log("Button clicked!");
+});</code></pre>
+
+<button onclick="runMouseEvent()">Test Mouse Event</button>
+<p id="mouse-output"></p>
+
+
+<!-- 2. Keyboard Events -->
+<h3>2. Keyboard Events</h3>
+
+<p>
+    Keyboard events occur when a user presses or releases
+    keys on the keyboard.
+</p>
+
+<ul>
+    <li>keydown – Occurs when a key is pressed.</li>
+    <li>keyup – Occurs when a key is released.</li>
+</ul>
+
+<pre><code>document.addEventListener("keydown", function(event) {
+    console.log("Key pressed: " + event.key);
+});</code></pre>
+
+<button onclick="runKeyboardEvent()">Test Keyboard Event</button>
+<p id="keyboard-output"></p>
+
+
+<!-- 3. Form Events -->
+<h3>3. Form Events</h3>
+
+<p>
+    Form events occur when users interact with form
+    elements, such as entering text or submitting a form.
+</p>
+
+<ul>
+    <li>submit – Occurs when a form is submitted.</li>
+    <li>input – Occurs when the input value changes.</li>
+    <li>change – Occurs when an input value is changed.</li>
+</ul>
+
+<pre><code>form.addEventListener("submit", function(event) {
+    event.preventDefault();
+    console.log("Form submitted!");
+});</code></pre>
+
+<button onclick="runFormEvent()">Test Form Event</button>
+<p id="form-event-output"></p>
+
+
+<!-- 4. Window and Document Events -->
+<h3>4. Window and Document Events</h3>
+
+<p>
+    Window and document events occur when browser
+    or webpage activities take place.
+</p>
+
+<ul>
+    <li>load – Occurs when a webpage finishes loading.</li>
+    <li>resize – Occurs when the browser window is resized.</li>
+    <li>scroll – Occurs when the webpage is scrolled.</li>
+</ul>
+
+<pre><code>window.addEventListener("resize", function() {
+    console.log("Window resized!");
+});</code></pre>
+
+<button onclick="runWindowEvent()">Test Window Event</button>
+<p id="window-output"></p>
+
+</section>
 
     <!-- Event Triggers -->
     <section id="triggers">

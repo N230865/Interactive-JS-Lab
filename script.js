@@ -86,3 +86,138 @@ function runLexicalScope() {
     document.getElementById("lexical-output").textContent =
         "Inner function accessed the outer variable: " + result;
 }
+// Function Declaration Example
+function runFunctionDeclaration() {
+    let message = "Hello, JavaScript!";
+
+    document.getElementById("declaration-output").textContent =
+        message;
+}
+// Function Expression Example
+function runFunctionExpression() {
+    const add = function(a, b) {
+        return a + b;
+    };
+
+    let result = add(10, 20);
+
+    document.getElementById("expression-output").textContent =
+        "Result: " + result;
+}
+// Arrow Function Example
+function runArrowFunction() {
+    const multiply = (a, b) => {
+        return a * b;
+    };
+
+    let result = multiply(5, 4);
+
+    document.getElementById("arrow-output").textContent =
+        "Result: " + result;
+}
+// Anonymous Function Example
+function runAnonymousFunction() {
+    const showMessage = function() {
+        return "This is an anonymous function!";
+    };
+
+    document.getElementById("anonymous-output").textContent =
+        showMessage();
+}
+// IIFE Example
+function runIIFE() {
+    let result = (function() {
+        return "IIFE executed immediately!";
+    })();
+
+    document.getElementById("iife-output").textContent = result;
+}
+// Function with Parameters Example
+function runParameters() {
+    function addToCart(item, quantity) {
+        console.log(item, quantity);
+
+        return "Food Item: " + item + " | Quantity: " + quantity;
+    }
+
+    let result = addToCart("Biryani", 2);
+
+    document.getElementById("parameters-output").textContent = result;
+}
+
+// B. Function without Parameters
+function runWithoutParameters() {
+    function welcome() {
+        console.log("Welcome to Interactive JS Lab!");
+        return "Welcome to Interactive JS Lab!";
+    }
+
+    document.getElementById("without-parameters-output").textContent =
+        welcome();
+}
+
+
+// C. Function with Return Value
+function runReturnValue() {
+    function calculateBill(price, quantity) {
+        return price * quantity;
+    }
+
+    let bill = calculateBill(100, 3);
+
+    console.log("Total Bill: ₹" + bill);
+
+    document.getElementById("return-output").textContent =
+        "Total Bill: ₹" + bill;
+}
+
+
+// D. Function without Return Value
+function runNoReturn() {
+    function showMessage() {
+        console.log("Order placed successfully!");
+
+        document.getElementById("no-return-output").textContent =
+            "Order placed successfully!";
+    }
+
+    showMessage();
+}
+
+function runMouseEvent() {
+    console.log("Button clicked!");
+
+    document.getElementById("mouse-output").textContent =
+        "Mouse click event triggered successfully!";
+}
+
+// B. Keyboard Event
+function runKeyboardEvent() {
+    document.getElementById("keyboard-output").textContent =
+        "Press any key on your keyboard!";
+
+    document.addEventListener("keydown", function(event) {
+        console.log("Key pressed: " + event.key);
+
+        document.getElementById("keyboard-output").textContent =
+            "You pressed: " + event.key;
+    }, { once: true });
+}
+
+
+// C. Form Event
+function runFormEvent() {
+    console.log("Form submitted!");
+
+    document.getElementById("form-event-output").textContent =
+        "Form submit event triggered successfully!";
+}
+
+
+// D. Window Event
+function runWindowEvent() {
+    console.log("Window event triggered!");
+
+    document.getElementById("window-output").textContent =
+        "Window event example executed successfully!";
+}
