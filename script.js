@@ -264,3 +264,90 @@ function searchFood() {
 // =====================================
 
 displayCart();
+
+// TYPEWRITER.JS ANIMATION
+
+function startTypewriter() {
+
+    var app = document.getElementById('typewriter');
+
+    var typewriter = new Typewriter(app, {
+        loop: true,
+        delay: 75
+    });
+
+
+    typewriter
+        
+        .typeString('Fresh Food, Happy Campus!')
+        .pauseFor(1500)
+        .deleteAll()
+        .typeString('Order Your Favourite Food Right Now!')
+        .pauseFor(1500)
+        .deleteAll()
+        .typeString("Delicious Meals Await You")
+        .pauseFor(1500)
+        .deleteAll()
+        .typeString("Taste The Happiness!")
+        .pauseFor(1500)
+        .deleteAll()
+        .start();
+}
+
+startTypewriter();
+
+// VANILLA TILT.JS EFFECT
+
+function applyTiltEffect() {
+
+    var foodItems = document.querySelectorAll('.food-item');
+
+    VanillaTilt.init(foodItems, {
+        max: 20,
+        speed: 400,
+        glare: true,
+        "max-glare": 0.3,
+    });
+
+}
+
+applyTiltEffect();
+// AOS ANIMATION
+
+function startAOS() {
+
+    AOS.init({
+        duration: 1000,
+        once: true
+    });
+
+}
+
+startAOS();
+// SCROLLREVEAL.JS ANIMATION
+
+// SCROLLREVEAL.JS ANIMATION
+
+function startScrollReveal() {
+
+    // Special Offers animation
+    ScrollReveal().reveal('#special-offers .food-item', {
+        distance: '50px',
+        duration: 1000,
+        origin: 'bottom',
+        interval: 200,
+        reset: false
+    });
+
+    // Food Menu animation
+    ScrollReveal().reveal('#food-menu .food-item', {
+        distance: '50px',
+        duration: 1000,
+        origin: 'bottom',
+        interval: 150,
+        reset: false
+    });
+
+}
+
+startScrollReveal();
