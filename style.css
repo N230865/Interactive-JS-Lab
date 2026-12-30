@@ -1,6 +1,6 @@
 
 /* =====================================
-   INTERACTIVE JS LAB
+   CAMPUS CANTEEN
    TEAL & SAND - LIGHT THEME
 ===================================== */
 
@@ -22,198 +22,44 @@ body {
     line-height: 1.6;
 }
 
-/* Navigation Bar */
-header {
-    background-color: #FFFFFF;
-    padding: 18px 35px;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    box-shadow: 0 3px 15px rgba(24, 63, 70, 0.08);
-}
+/* =====================================
+   NAVIGATION BAR
+===================================== */
 
-nav {
+.navbar {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
+    padding: 20px 50px;
+    background-color: #FFFFFF;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
 }
 
-
-nav h2 {
-    color: #287C75;
+.logo {
     font-size: 24px;
-    font-weight: 700;
+    font-weight: bold;
+    color: #183F46;
 }
 
-nav ul {
-    list-style: none;
+.navbar nav {
     display: flex;
-    gap: 22px;
-    flex-wrap: wrap;
+    gap: 30px;
 }
 
-nav ul li a {
+.navbar nav a {
     text-decoration: none;
     color: #183F46;
-    font-size: 14px;
     font-weight: 600;
-    transition: color 0.3s ease;
+    transition: 0.3s;
 }
 
-nav ul li a:hover {
-    color: #73B7A8;
+.navbar nav a:hover {
+    color: #e67e22;
 }
 
-/* Main Sections */
-section {
-    padding: 60px 35px;
-    min-height: 180px;
-    scroll-margin-top: 100px;
-}
-
-/* Home Section */
-#home {
-    background: linear-gradient(135deg, #F1F7F5, #CDE5DF);
-    text-align: center;
-    padding: 40px 20px;
-    border-radius: 0 0 25px 25px;
-    height:200px;
-    min-height:200px;
-    box-sizing:border-box;
-
-}
-
-#home h1 {
-    color: #287C75;
-    font-size: 38px;
-    margin-bottom: 15px;
-}
-
-#home p {
-    color: #42666A;
-    font-size: 17px;
-}
-
-/* Learning Sections */
-#variables,
-#functions,
-#events,
-#triggers,
-#popups,
-#menu {
-    background-color: #FFFFFF;
-    margin: 25px auto;
-    width: 90%;
-    border-radius: 18px;
-    padding: 35px;
-    box-shadow: 0 5px 20px rgba(24, 63, 70, 0.07);
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
-}
-
-/* Hover Effect */
-#variables:hover,
-#functions:hover,
-#events:hover,
-#triggers:hover,
-#popups:hover,
-#menu:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 25px rgba(40, 124, 117, 0.12);
-}
-
-/* Section Headings */
-section h2 {
-    color: #287C75;
-    font-size: 25px;
-    margin-bottom: 15px;
-}
-
-/* Responsive Design */
-@media (max-width: 768px) {
-
-    nav {
-        flex-direction: column;
-    }
-
-    nav ul {
-        justify-content: center;
-        gap: 12px;
-    }
-
-    nav ul li a {
-        font-size: 13px;
-    }
-
-    section {
-        padding: 35px 20px;
-    }
-
-    #home h1 {
-        font-size: 28px;
-    }
-
-    #variables,
-    #functions,
-    #events,
-    #triggers,
-    #popups,
-    #menu {
-        width: 95%;
-        padding: 25px;
-    }
-}
-
-/* Code Example Boxes */
-pre {
-    background-color: #F0F2F2;
-    padding: 22px;
-    border-radius: 12px;
-    margin: 15px 0 20px;
-    overflow-x: auto;
-    border: 1px solid #DCE5E3;
-}
-
-pre code {
-    font-family: 'Consolas', 'Courier New', monospace;
-    font-size: 15px;
-    color: #287C45;
-    line-height: 1.8;
-    white-space: pre;
-    display: block;
-}
-/* Improve spacing in Variables section */
-#variables {
-    line-height: 1.7;
-}
-
-#variables h2 {
-    margin-bottom: 20px;
-}
-
-#variables h3 {
-    margin-top: 22px;
-    margin-bottom: 10px;
-}
-
-#variables h4 {
-    margin-top: 14px;
-    margin-bottom: 6px;
-}
-
-#variables p {
-    margin-bottom: 12px;
-}
-
-#variables pre {
-    margin-top: 12px;
-    margin-bottom: 22px;
-    padding: 24px;
-}
-
-/* Food Menu Image Cards */
+/* =====================================
+   FOOD MENU
+===================================== */
 
 .food-menu {
     display: grid;
@@ -271,7 +117,9 @@ pre code {
     background: #183F46;
 }
 
-/* Responsive Food Menu */
+/* =====================================
+   RESPONSIVE FOOD MENU
+===================================== */
 
 @media (max-width: 768px) {
     .food-menu {
@@ -285,13 +133,16 @@ pre code {
     }
 }
 
-/* Increase Fresh Juice image height */
+/* Fresh Juice Image */
+
 .food-item:nth-child(5) img {
     height: 260px;
     object-position: top;
 }
 
-/* Shopping Cart Layout */
+/* =====================================
+   SHOPPING CART
+===================================== */
 
 .cart-container {
     display: grid;
@@ -301,7 +152,7 @@ pre code {
     align-items: start;
 }
 
-/* Cart Items Section */
+/* Cart Items */
 
 #cart-items {
     background: #FFFFFF;
@@ -329,7 +180,7 @@ pre code {
     color: #45636A;
 }
 
-/* Cart Action Buttons */
+/* Cart Buttons */
 
 #cart-items button {
     background: #287C75;
@@ -346,7 +197,9 @@ pre code {
     background: #183F46;
 }
 
-/* Bill Summary */
+/* =====================================
+   BILL SUMMARY
+===================================== */
 
 .cart-summary {
     background: #CDE5DF;
@@ -380,7 +233,9 @@ pre code {
     text-align: center;
 }
 
-/* Place Order Button */
+/* =====================================
+   PLACE ORDER BUTTON
+===================================== */
 
 #place-order-button {
     grid-column: 1 / -1;
@@ -400,7 +255,9 @@ pre code {
     transform: translateY(-2px);
 }
 
-/* Responsive Cart */
+/* =====================================
+   RESPONSIVE SHOPPING CART
+===================================== */
 
 @media (max-width: 768px) {
     .cart-container {
@@ -411,7 +268,11 @@ pre code {
         grid-column: auto;
     }
 }
-/* Food Search Bar */
+
+/* =====================================
+   FOOD SEARCH BAR
+===================================== */
+
 .search-container {
     margin: 20px 0 25px;
     max-width: 450px;
@@ -438,9 +299,117 @@ pre code {
     border-color: #287C75;
     box-shadow: 0 0 8px rgba(40, 124, 117, 0.2);
 }
+
+/* =====================================
+   CUSTOMER NAME
+===================================== */
+
 #customer-name-output {
     color: #287C75;
     font-weight: 600;
     font-size: 16px;
     margin: 15px 0;
+}
+
+/* =====================================
+   RESPONSIVE NAVIGATION BAR
+===================================== */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .navbar nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+}
+
+/* ===== Improved Main Layout ===== */
+
+main {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 40px 30px 60px;
+}
+
+/* Food Menu Heading */
+#menu h2 {
+    font-size: 30px;
+    margin-bottom: 12px;
+    color: #183F46;
+}
+
+#menu p {
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+/* Search Bar */
+#food-search {
+    width: 100%;
+    max-width: 450px;
+    padding: 15px 18px;
+    margin: 15px 0 30px;
+    border: 1px solid #d5e2df;
+    border-radius: 12px;
+    font-size: 15px;
+    outline: none;
+}
+
+#food-search:focus {
+    border-color: #287f78;
+    box-shadow: 0 0 8px rgba(40, 127, 120, 0.15);
+}
+
+/* Food Cards Layout */
+.food-menu {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    margin-top: 25px;
+}
+
+/* Individual Food Card */
+.food-item {
+    overflow: hidden;
+    border-radius: 16px;
+    background: white;
+    box-shadow: 0 5px 18px rgba(24, 63, 70, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.food-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(24, 63, 70, 0.15);
+}
+
+/* Responsive Layout */
+@media (max-width: 900px) {
+    .food-menu {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    main {
+        padding: 25px 15px;
+    }
+
+    .food-menu {
+        grid-template-columns: 1fr;
+    }
+
+    #menu h2 {
+        font-size: 25px;
+    }
 }
