@@ -344,8 +344,8 @@ function startScrollReveal() {
         distance: '50px',
         duration: 1000,
         origin: 'bottom',
-        interval: 150,
-        reset: false
+        interval: 140,
+        reset: false,
     });
 
 }
